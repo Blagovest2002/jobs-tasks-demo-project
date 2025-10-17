@@ -1,0 +1,43 @@
+# ---- .NET ----
+bin
+obj
+.user
+.suo
+.userprefs
+.nupkg
+.snupkg
+.vs
+.swp
+# Rider  VSCode
+.idea
+.vscode
+
+# Logs
+.log
+logs
+
+# ---- Node  Angular ----
+node_modules
+dist
+.tmp
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Angular cache
+.angular
+# Coverage
+coverage
+
+# Env files
+.env
+.local
+.env.
+.env.local
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Project exports (optional) ----
+TaskJobsApiexports

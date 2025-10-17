@@ -1,0 +1,25 @@
+# Normalize line endings
+* text=auto
+
+# Treat these as text
+*.cs text diff=csharp
+*.csproj text
+*.sln text
+*.ts text
+*.html text
+*.css text
+*.json text
+*.yml text
+*.yaml text
+*.md text
+
+# Binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+
+# Improve diffs for C#
+[diff "csharp"]
+  xfuncname = "^[[:space:]]*(public|protected|private|internal).*"
